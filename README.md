@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+meu+nome+%C3%A9+Reversi!;L%C3%B3gica+de+programa%C3%A7%C3%A3o;Java+com+Spring+Boot;Depois+HTML%2C+CSS+e+JavaScript;Rumo+ao+full+stack;Futuro+aluno+de+ADS+(2027)" alt="Olá, meu nome é Reversi!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+meu+nome+%C3%A9+Reversi!;Come%C3%A7ando+pelo+front-end;HTML%2C+CSS+e+JavaScript;Depois+back-end+com+Java;Rumo+ao+full+stack;Futuro+aluno+de+ADS+(2027)" alt="Olá, meu nome é Reversi!" />
 </p>
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,godot,git,github&theme=dark&perline=8" alt="Java, Spring, HTML, CSS, JavaScript, Godot, Git e GitHub" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,java,vscode,git,github&theme=dark&perline=7" alt="HTML, CSS, JavaScript, Java, VS Code, Git e GitHub" />
   </a>
 </p>
 
@@ -21,10 +21,11 @@
 ### No momento
 
 - Já estou matriculado em **Análise e Desenvolvimento de Sistemas (ADS)**. As aulas começam em 2027.
-- Estou retomando o curso de **lógica de programação** e fazendo os exercícios em Java.
-- Em seguida vem o bootcamp **Itaú - Java com Inteligência Artificial**, da DIO: Java, orientação a objetos, Spring Boot e IA generativa.
-- Depois parto para o **front-end** com **HTML**, **CSS** e **JavaScript**, para chegar ao **full stack**.
-- Meus exercícios ficam registrados no [estudos-java](https://github.com/oReversi/estudos-java).
+- Pratico **lógica de programação** e já fiz meus primeiros exercícios em Java no [estudos-java](https://github.com/oReversi/estudos-java).
+- Agora vou começar pelo **front-end**: **HTML**, **CSS** e **JavaScript**, com o Curso em Vídeo.
+- Depois vem o **back-end** com **Java**, para chegar ao **full stack**.
+- Estou criando o **Terras Rubras**, um sistema de RPG de mesa que se passa no sertão, com cangaço e elementos sobrenaturais.
+- Aprendo a programar para construir as minhas próprias ferramentas.
 
 </td>
 <td valign="top" width="42%">
@@ -32,25 +33,14 @@
 ### Próximos passos
 
 - [ ] Terminar o curso de lógica de programação
-- [ ] Concluir o bootcamp de Java da DIO
-- [ ] Aprender orientação a objetos e Spring Boot
 - [ ] Montar minhas primeiras páginas com HTML e CSS
 - [ ] Deixar as páginas interativas com JavaScript
+- [ ] Voltar para o Java e aprender orientação a objetos
+- [ ] Ir mais fundo em Git e GitHub
 
 </td>
 </tr>
 </table>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:006bed,100:0d1117&height=2" alt="" />
-
-<h3 align="center">Projetos</h3>
-
-| Projeto | Sobre |
-|---|---|
-| **Éden Tabletop** | RPG de mesa em 3D feito em Godot, com modo construtor e câmera de cinema. |
-| **Terras Rubras** | Sistema de RPG de mesa que se passa no sertão, com cangaço e elementos sobrenaturais. |
-| **BloqueiaDopamina** | Meu primeiro projeto de front-end: um dashboard de estudos que bloqueia YouTube, Instagram, TikTok e X enquanto está aberto. Em planejamento. |
-| [**Cafetam**](https://github.com/oReversi/Cafetam.discord) | Bot para o Discord que rola dados de RPG. |
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:006bed,100:0d1117&height=2" alt="" />
 
@@ -65,16 +55,20 @@
   <img height="165" src="https://streak-stats.demolab.com/?user=oReversi&theme=dracula&hide_border=true&timezone=America%2FSao_Paulo&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
+<p align="center">
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oReversi&theme=dracula" alt="Atividade no GitHub" />
+</p>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:006bed,100:0d1117&height=2" alt="" />
 
 <h3 align="center">Contato</h3>
 
 <p align="center">
   <a href="https://discord.com/users/1204764081517633616">
-    <img src="assets/contato-1.svg" alt="Discord" />
+    <img src="https://raw.githubusercontent.com/oReversi/oReversi/main/assets/contato-1.svg" alt="Discord" />
   </a>
   <a href="https://www.linkedin.com/in/iuri-teles-santos-023049262/">
-    <img src="assets/contato-2.svg" alt="LinkedIn" />
+    <img src="https://raw.githubusercontent.com/oReversi/oReversi/main/assets/contato-2.svg" alt="LinkedIn" />
   </a>
 </p>
 
